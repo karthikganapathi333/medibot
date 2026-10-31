@@ -29,8 +29,7 @@ https://medibot-by-sks.streamlit.app/
 MediChat-Streamlit/
 │
 ├── app.py                  # Streamlit application
-├── connect_llm.py                # LLM connection script
-├── create_memory.py              # Builds the FAISS vector database
+├── create_memory.py         # Builds the FAISS vector database
 │
 ├── vector_db/
 │   └── faiss_db/
@@ -40,7 +39,11 @@ MediChat-Streamlit/
 ├── data/
 │   └── GALE_ENCYCLOPEDIA.pdf      # Medical knowledge base
 │
-├── .env                          # Environment variables
+├── images/
+│   └── favicon.ico              # Browser icon
+│
+├── .env.example                  # Environment variables template
+├── .gitignore                    # Git ignore rules
 ├── requirements.txt              # Python dependencies
 ├── README.md
 └── LICENSE
@@ -85,11 +88,14 @@ Create a `.env` file in the project root and add your Groq API key.
 
 ```env
 GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL_ID=qwen/qwen3.8-27b
 ```
 
 You can obtain an API key from:
 
 https://console.groq.com/
+
+**Note**: The default model is `qwen/qwen3.8-27b`. You can change the `GROQ_MODEL_ID` to any supported Groq model. See available models at: https://console.groq.com/docs/models
 
 ### 5. Build the Vector Database
 
