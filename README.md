@@ -4,13 +4,6 @@ MediBot is an intelligent **Retrieval Augmented Generation (RAG)** powered medic
 
 ---
 
-## 🌐 Live Demo
-
-🚀 **Try the application here:**
-https://medibot-by-sks.streamlit.app/
-
----
-
 ## ✨ Features
 
 * 📚 RAG pipeline powered by **FAISS** for semantic document retrieval
@@ -56,8 +49,8 @@ MediChat-Streamlit/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shivakumarsouta/MediChat-Streamlit.git
-cd MediChat-Streamlit
+git clone https://github.com/karthikganapathi333/Medibot.git
+cd Medibot
 ```
 
 ### 2. Create a Virtual Environment (Recommended)
@@ -211,15 +204,6 @@ See the `LICENSE` file for more information.
 
 ---
 
-## 👨‍💻 Author
 
-**Shiva Kumar Souta**
-
-* GitHub: https://github.com/shivakumarsouta
-* LinkedIn: https://linkedin.com/in/shivakumarsouta
-* Portfolio: https://shivakumarsouta-portfolio.vercel.app/
-* Email: [shivakumarsouta18@gmail.com](mailto:shivakumarsouta18@gmail.com)
-
----
 
 ⭐ If you found this project helpful, consider giving it a **star** on GitHub.
